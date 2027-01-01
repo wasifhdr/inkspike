@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+wrangler.local.jsonc
+*.local
+.env
+.env.*
+!.env.example
+.impeccable/
